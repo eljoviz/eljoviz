@@ -17,7 +17,7 @@
 - 💻 Explorando el mundo del desarrollo de software y sumergiéndome en nuevas tecnologías.
 - 🎓 Siempre dispuesto a aprender cosas nuevas y afrontar nuevos retos.
 - 💡 Me encanta la resolución de problemas y optimizar código.
-- 📫 Puedes contactarme en: **[Tu Email Aquí]**
+- 📫 Puedes contactarme en: **josevizgon@gmail.com**
 
 ---
 
